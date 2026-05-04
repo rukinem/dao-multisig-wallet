@@ -1,0 +1,35 @@
+# 🏛️ dao-multisig-wallet
+
+Multi-signature wallet for DAOs with role-based permissions
+
+## Features
+
+- Multi-sig approval
+- Role-based access
+- Transaction queue
+- Execution delay
+- Emergency pause
+
+## Tech Stack
+
+- **Smart Contracts:** Solidity ^0.8.20
+- **Framework:** Hardhat
+- **Frontend:** Next.js + TypeScript
+- **Web3:** ethers.js / wagmi
+
+## Getting Started
+
+```bash
+npm install
+npx hardhat compile
+npx hardhat test
+npx hardhat run scripts/deploy.js --network localhost
+```
+
+## License
+
+MIT
+
+---
+
+Part of the **DAO** dApp collection by [@rukinem](https://github.com/rukinem)
